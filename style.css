@@ -1,0 +1,213 @@
+/* ---------- General ---------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1, h2, h3 {
+  color: #1e3a8a;
+}
+
+/* ---------- Header and navigation (Flexbox) ---------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 30px;
+  background-color: #1e3a8a;
+}
+
+.logo {
+  margin: 0;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #3b82f6;
+  border-radius: 5px;
+}
+
+/* The menu button is hidden on big screens */
+#menu-button {
+  display: none;
+  padding: 8px 15px;
+  font-size: 16px;
+}
+
+/* ---------- Home page ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 30px;
+  background-color: #eff6ff;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero img {
+  flex: 1;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #1d4ed8;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #1e3a8a;
+}
+
+.why {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+/* ---------- Other pages ---------- */
+.page-title {
+  padding: 40px 30px;
+  text-align: center;
+  background-color: #eff6ff;
+}
+
+/* Services page (Grid) */
+.services {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 40px 30px;
+}
+
+.service {
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #1d4ed8;
+}
+
+/* Contact page */
+.contact {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: #1d4ed8;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#form-message {
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: #1e3a8a;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Mobile view (screens 700px wide or smaller) ---------- */
+@media (max-width: 700px) {
+  #menu-button {
+    display: block;
+  }
+
+  /* The menu is hidden until the Menu button is clicked */
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+}

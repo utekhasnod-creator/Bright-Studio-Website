@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Studio | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header with the navigation bar (the same on every page) -->
+  <header>
+    <h2 class="logo">Bright Studio</h2>
+    <button id="menu-button">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Contact us</h1>
+      <p>Send us a message get a reply soon.</p>
+    </section>
+
+    <section class="contact">
+      <form id="contact-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name">
+
+        <label for="email">Your email</label>
+        <input type="text" id="email">
+
+        <label for="message">Your message</label>
+        <textarea id="message" rows="5"></textarea>
+
+        <button type="submit">Send message</button>
+        <p id="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bright Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
